@@ -1,0 +1,466 @@
+setup1->
+
+
+Microsoft Windows [Version 10.0.26100.7840]
+(c) Microsoft Corporation. All rights reserved.
+
+(base) D:\Mac\pwskills\pro>conda create -p venv python==3.8
+3 channel Terms of Service accepted
+Retrieving notices: done
+Channels:
+ - defaults
+Platform: win-64
+Collecting package metadata (repodata.json): done
+Solving environment: done
+
+## Package Plan ##
+
+  environment location: D:\Mac\pwskills\pro\venv
+
+  added / updated specs:
+    - python==3.8
+
+
+The following packages will be downloaded:
+
+    package                    |            build
+    ---------------------------|-----------------
+    openssl-1.1.1w             |       h2bbff1b_0         5.5 MB
+    pip-24.2                   |   py38haa95532_0         2.4 MB
+    python-3.8.0               |       hff0d562_2        15.9 MB
+    setuptools-75.1.0          |   py38haa95532_0         1.6 MB
+    sqlite-3.51.1              |       hda9a48d_0         917 KB
+    ucrt-10.0.22621.0          |       haa95532_0         620 KB
+    vc-14.3                    |      h2df5915_10          19 KB
+    vc14_runtime-14.44.35208   |      h4927774_10         825 KB
+    vs2015_runtime-14.44.35208 |      ha6b5a95_10          19 KB
+    wheel-0.44.0               |   py38haa95532_0         137 KB
+    ------------------------------------------------------------
+                                           Total:        27.9 MB
+
+The following NEW packages will be INSTALLED:
+
+  ca-certificates    pkgs/main/win-64::ca-certificates-2025.12.2-haa95532_0
+  openssl            pkgs/main/win-64::openssl-1.1.1w-h2bbff1b_0
+  pip                pkgs/main/win-64::pip-24.2-py38haa95532_0
+  python             pkgs/main/win-64::python-3.8.0-hff0d562_2
+  setuptools         pkgs/main/win-64::setuptools-75.1.0-py38haa95532_0
+  sqlite             pkgs/main/win-64::sqlite-3.51.1-hda9a48d_0
+  ucrt               pkgs/main/win-64::ucrt-10.0.22621.0-haa95532_0
+  vc                 pkgs/main/win-64::vc-14.3-h2df5915_10
+  vc14_runtime       pkgs/main/win-64::vc14_runtime-14.44.35208-h4927774_10
+  vs2015_runtime     pkgs/main/win-64::vs2015_runtime-14.44.35208-ha6b5a95_10
+  wheel              pkgs/main/win-64::wheel-0.44.0-py38haa95532_0
+
+
+Proceed ([y]/n)? y
+
+
+Downloading and Extracting Packages:
+
+Preparing transaction: done                                                                                                           
+Verifying transaction: done                                                                                                           
+Executing transaction: done                                                                                                           
+#                                                                                                                                     
+# To activate this environment, use                                                                                                   
+#                                                                                                                                     
+#     $ conda activate D:\Mac\pwskills\pro\venv                                                                                       
+#                                                                                                                                     
+# To deactivate an active environment, use                                                                                            
+#
+#     $ conda deactivate
+
+
+(base) D:\Mac\pwskills\pro>conda activate /venv
+
+EnvironmentLocationNotFound: Not a conda environment: D:\venv
+
+ERROR: 'conda activate /venv' exited with code 1.
+ERROR: 'conda activate /venv' exited with code 1.
+
+(base) D:\Mac\pwskills\pro>conda activate venv
+
+EnvironmentNameNotFound: Could not find conda environment: venv
+You can list all discoverable environments with `conda info --envs`.
+
+
+ERROR: 'conda activate venv' exited with code 1.
+ERROR: 'conda activate /venv' exited with code 1.
+
+(base) D:\Mac\pwskills\pro>conda activate venv
+
+EnvironmentNameNotFound: Could not find conda environment: venv
+You can list all discoverable environments with `conda info --envs`.
+
+ERROR: 'conda activate /venv' exited with code 1.
+
+(base) D:\Mac\pwskills\pro>conda activate venv
+
+ERROR: 'conda activate /venv' exited with code 1.
+
+(base) D:\Mac\pwskills\pro>conda activate venv
+ERROR: 'conda activate /venv' exited with code 1.
+
+(base) D:\Mac\pwskills\pro>conda activate venv
+
+EnvironmentNameNotFound: Could not find conda environment: venv
+You can list all discoverable environments with `conda info --envs`.
+
+
+ERROR: 'conda activate venv' exited with code 1.
+
+(base) D:\Mac\pwskills\pro>conda activate venv/
+
+(D:\Mac\pwskills\pro\venv) D:\Mac\pwskills\pro>python setup.py install
+running install
+D:\Mac\pwskills\pro\venv\lib\site-packages\setuptools\_distutils\cmd.py:66: SetuptoolsDeprecationWarning: setup.py install is deprecated.
+!!
+
+        ********************************************************************************
+        Please avoid running ``setup.py`` directly.
+        Instead, use pypa/build, pypa/installer or other
+        standards-based tools.
+
+        See https://blog.ganssle.io/articles/2021/10/setup-py-deprecated.html for details.
+        ********************************************************************************
+
+!!
+  self.initialize_options()
+D:\Mac\pwskills\pro\venv\lib\site-packages\setuptools\_distutils\cmd.py:66: EasyInstallDeprecationWarning: easy_install command is deprecated.
+!!
+
+        ********************************************************************************
+        Please avoid running ``setup.py`` and ``easy_install``.
+        Instead, use pypa/build, pypa/installer or other
+        standards-based tools.
+
+        See https://github.com/pypa/setuptools/issues/917 for details.
+        ********************************************************************************
+
+!!
+  self.initialize_options()
+running bdist_egg
+running egg_info
+creating DiamondPricePrediction.egg-info
+writing DiamondPricePrediction.egg-info\PKG-INFO
+writing dependency_links to DiamondPricePrediction.egg-info\dependency_links.txt
+writing requirements to DiamondPricePrediction.egg-info\requires.txt
+writing top-level names to DiamondPricePrediction.egg-info\top_level.txt
+writing manifest file 'DiamondPricePrediction.egg-info\SOURCES.txt'
+reading manifest file 'DiamondPricePrediction.egg-info\SOURCES.txt'
+writing manifest file 'DiamondPricePrediction.egg-info\SOURCES.txt'
+installing library code to build\bdist.win-amd64\egg
+running install_lib
+running build_py
+creating build\lib\src
+copying src\__init__.py -> build\lib\src
+creating build\bdist.win-amd64\egg
+creating build\bdist.win-amd64\egg\src
+copying build\lib\src\__init__.py -> build\bdist.win-amd64\egg\src
+byte-compiling build\bdist.win-amd64\egg\src\__init__.py to __init__.cpython-38.pyc
+creating build\bdist.win-amd64\egg\EGG-INFO
+copying DiamondPricePrediction.egg-info\PKG-INFO -> build\bdist.win-amd64\egg\EGG-INFO
+copying DiamondPricePrediction.egg-info\SOURCES.txt -> build\bdist.win-amd64\egg\EGG-INFO
+copying DiamondPricePrediction.egg-info\dependency_links.txt -> build\bdist.win-amd64\egg\EGG-INFO
+copying DiamondPricePrediction.egg-info\requires.txt -> build\bdist.win-amd64\egg\EGG-INFO
+copying DiamondPricePrediction.egg-info\top_level.txt -> build\bdist.win-amd64\egg\EGG-INFO
+zip_safe flag not set; analyzing archive contents...
+creating dist
+creating 'dist\DiamondPricePrediction-0.0.1-py3.8.egg' and adding 'build\bdist.win-amd64\egg' to it
+removing 'build\bdist.win-amd64\egg' (and everything under it)
+Processing DiamondPricePrediction-0.0.1-py3.8.egg
+Copying DiamondPricePrediction-0.0.1-py3.8.egg to d:\mac\pwskills\pro\venv\lib\site-packages
+Adding DiamondPricePrediction 0.0.1 to easy-install.pth file
+
+Installed d:\mac\pwskills\pro\venv\lib\site-packages\diamondpriceprediction-0.0.1-py3.8.egg
+Processing dependencies for DiamondPricePrediction==0.0.1
+Searching for scikit-learn
+Reading https://pypi.org/simple/scikit-learn/
+Downloading https://files.pythonhosted.org/packages/0e/d4/40988bf3b8e34feec1d0e6a051446b1f66225f8529b9309becaeef62b6c4/scikit_learn-1.8.0.tar.gz#sha256=9bccbb3b40e3de10351f8f5068e105d0f4083b1a65fa07b6634fbc401a6287fd
+Best match: scikit-learn 1.8.0
+Processing scikit_learn-1.8.0.tar.gz
+error: Couldn't find a setup script in C:\Users\admin\AppData\Local\Temp\easy_install-ofnz0v_r\scikit_learn-1.8.0.tar.gz
+
+(D:\Mac\pwskills\pro\venv) D:\Mac\pwskills\pro>python setup.py install
+running install
+D:\Mac\pwskills\pro\venv\lib\site-packages\setuptools\_distutils\cmd.py:66: SetuptoolsDeprecationWarning: setup.py install is deprecated.
+!!
+
+        ********************************************************************************
+        Please avoid running ``setup.py`` directly.
+        Instead, use pypa/build, pypa/installer or other
+        standards-based tools.
+
+        See https://blog.ganssle.io/articles/2021/10/setup-py-deprecated.html for details.
+        ********************************************************************************
+
+!!
+  self.initialize_options()
+D:\Mac\pwskills\pro\venv\lib\site-packages\setuptools\_distutils\cmd.py:66: EasyInstallDeprecationWarning: easy_install command is deprecated.
+!!
+
+        ********************************************************************************
+        Please avoid running ``setup.py`` and ``easy_install``.
+        Instead, use pypa/build, pypa/installer or other
+        standards-based tools.
+
+        See https://github.com/pypa/setuptools/issues/917 for details.
+        ********************************************************************************
+
+!!
+  self.initialize_options()
+running bdist_egg
+running egg_info
+writing DiamondPricePrediction.egg-info\PKG-INFO
+writing dependency_links to DiamondPricePrediction.egg-info\dependency_links.txt
+writing requirements to DiamondPricePrediction.egg-info\requires.txt
+writing top-level names to DiamondPricePrediction.egg-info\top_level.txt
+reading manifest file 'DiamondPricePrediction.egg-info\SOURCES.txt'
+writing manifest file 'DiamondPricePrediction.egg-info\SOURCES.txt'
+installing library code to build\bdist.win-amd64\egg
+running install_lib
+running build_py
+copying src\__init__.py -> build\lib\src
+creating build\bdist.win-amd64\egg
+creating build\bdist.win-amd64\egg\src
+copying build\lib\src\__init__.py -> build\bdist.win-amd64\egg\src
+byte-compiling build\bdist.win-amd64\egg\src\__init__.py to __init__.cpython-38.pyc
+creating build\bdist.win-amd64\egg\EGG-INFO
+copying DiamondPricePrediction.egg-info\PKG-INFO -> build\bdist.win-amd64\egg\EGG-INFO
+copying DiamondPricePrediction.egg-info\SOURCES.txt -> build\bdist.win-amd64\egg\EGG-INFO
+copying DiamondPricePrediction.egg-info\dependency_links.txt -> build\bdist.win-amd64\egg\EGG-INFO
+copying DiamondPricePrediction.egg-info\requires.txt -> build\bdist.win-amd64\egg\EGG-INFO
+creating build\bdist.win-amd64\egg\EGG-INFO
+copying DiamondPricePrediction.egg-info\PKG-INFO -> build\bdist.win-amd64\egg\EGG-INFO
+copying DiamondPricePrediction.egg-info\SOURCES.txt -> build\bdist.win-amd64\egg\EGG-INFO
+copying DiamondPricePrediction.egg-info\dependency_links.txt -> build\bdist.win-amd64\egg\EGG-INFO
+copying DiamondPricePrediction.egg-info\requires.txt -> build\bdist.win-amd64\egg\EGG-INFO
+copying DiamondPricePrediction.egg-info\dependency_links.txt -> build\bdist.win-amd64\egg\EGG-INFO
+copying DiamondPricePrediction.egg-info\requires.txt -> build\bdist.win-amd64\egg\EGG-INFO
+copying DiamondPricePrediction.egg-info\requires.txt -> build\bdist.win-amd64\egg\EGG-INFO
+copying DiamondPricePrediction.egg-info\top_level.txt -> build\bdist.win-amd64\egg\EGG-INFO
+zip_safe flag not set; analyzing archive contents...
+creating 'dist\DiamondPricePrediction-0.0.1-py3.8.egg' and adding 'build\bdist.win-amd64\egg' to it
+removing 'build\bdist.win-amd64\egg' (and everything under it)
+Processing DiamondPricePrediction-0.0.1-py3.8.egg
+Removing d:\mac\pwskills\pro\venv\lib\site-packages\DiamondPricePrediction-0.0.1-py3.8.egg
+error: [WinError 32] The process cannot access the file because it is being used by another process: 'd:\\mac\\pwskills\\pro\\venv\\lib\\site-packages\\DiamondPricePrediction-0.0.1-py3.8.egg'
+
+(D:\Mac\pwskills\pro\venv) D:\Mac\pwskills\pro>pip install -r requirements.txt
+Obtaining file:///D:/Mac/pwskills/pro (from -r requirements.txt (line 7))
+  Preparing metadata (setup.py) ... done
+Collecting pandas (from -r requirements.txt (line 1))
+  Downloading pandas-2.0.3-cp38-cp38-win_amd64.whl.metadata (18 kB)
+Collecting numpy (from -r requirements.txt (line 2))
+  Downloading numpy-1.24.4-cp38-cp38-win_amd64.whl.metadata (5.6 kB)
+Collecting seaborn (from -r requirements.txt (line 3))
+  Using cached seaborn-0.13.2-py3-none-any.whl.metadata (5.4 kB)
+Collecting flask (from -r requirements.txt (line 4))
+  Downloading flask-3.0.3-py3-none-any.whl.metadata (3.2 kB)
+Collecting scikit-learn (from -r requirements.txt (line 5))
+  Downloading scikit_learn-1.3.2-cp38-cp38-win_amd64.whl.metadata (11 kB)
+Collecting python-dateutil>=2.8.2 (from pandas->-r requirements.txt (line 1))
+  Using cached python_dateutil-2.9.0.post0-py2.py3-none-any.whl.metadata (8.4 kB)
+Collecting pytz>=2020.1 (from pandas->-r requirements.txt (line 1))
+  Using cached pytz-2025.2-py2.py3-none-any.whl.metadata (22 kB)
+Collecting tzdata>=2022.1 (from pandas->-r requirements.txt (line 1))
+  Using cached tzdata-2025.3-py2.py3-none-any.whl.metadata (1.4 kB)
+Collecting matplotlib!=3.6.1,>=3.4 (from seaborn->-r requirements.txt (line 3))
+  Downloading matplotlib-3.7.5-cp38-cp38-win_amd64.whl.metadata (5.8 kB)
+Collecting Werkzeug>=3.0.0 (from flask->-r requirements.txt (line 4))
+  Downloading werkzeug-3.0.6-py3-none-any.whl.metadata (3.7 kB)
+Collecting Jinja2>=3.1.2 (from flask->-r requirements.txt (line 4))
+  Using cached jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Collecting itsdangerous>=2.1.2 (from flask->-r requirements.txt (line 4))
+  Using cached itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+Collecting click>=8.1.3 (from flask->-r requirements.txt (line 4))
+  Downloading click-8.1.8-py3-none-any.whl.metadata (2.3 kB)
+Collecting blinker>=1.6.2 (from flask->-r requirements.txt (line 4))
+  Downloading blinker-1.8.2-py3-none-any.whl.metadata (1.6 kB)
+Collecting importlib-metadata>=3.6.0 (from flask->-r requirements.txt (line 4))
+  Downloading importlib_metadata-8.5.0-py3-none-any.whl.metadata (4.8 kB)
+Collecting scipy>=1.5.0 (from scikit-learn->-r requirements.txt (line 5))
+  Downloading scipy-1.10.1-cp38-cp38-win_amd64.whl.metadata (58 kB)
+Collecting joblib>=1.1.1 (from scikit-learn->-r requirements.txt (line 5))
+  Downloading joblib-1.4.2-py3-none-any.whl.metadata (5.4 kB)
+Collecting threadpoolctl>=2.0.0 (from scikit-learn->-r requirements.txt (line 5))
+  Downloading threadpoolctl-3.5.0-py3-none-any.whl.metadata (13 kB)
+Collecting colorama (from click>=8.1.3->flask->-r requirements.txt (line 4))
+  Using cached colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+Collecting zipp>=3.20 (from importlib-metadata>=3.6.0->flask->-r requirements.txt (line 4))
+  Downloading zipp-3.20.2-py3-none-any.whl.metadata (3.7 kB)
+Collecting MarkupSafe>=2.0 (from Jinja2>=3.1.2->flask->-r requirements.txt (line 4))
+  Downloading MarkupSafe-2.1.5-cp38-cp38-win_amd64.whl.metadata (3.1 kB)
+Collecting contourpy>=1.0.1 (from matplotlib!=3.6.1,>=3.4->seaborn->-r requirements.txt (line 3))
+  Downloading contourpy-1.1.1-cp38-cp38-win_amd64.whl.metadata (5.9 kB)
+Collecting cycler>=0.10 (from matplotlib!=3.6.1,>=3.4->seaborn->-r requirements.txt (line 3))
+  Using cached cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+Collecting fonttools>=4.22.0 (from matplotlib!=3.6.1,>=3.4->seaborn->-r requirements.txt (line 3))
+  Downloading fonttools-4.57.0-cp38-cp38-win_amd64.whl.metadata (104 kB)
+Collecting kiwisolver>=1.0.1 (from matplotlib!=3.6.1,>=3.4->seaborn->-r requirements.txt (line 3))
+  Downloading kiwisolver-1.4.7-cp38-cp38-win_amd64.whl.metadata (6.4 kB)
+Collecting packaging>=20.0 (from matplotlib!=3.6.1,>=3.4->seaborn->-r requirements.txt (line 3))
+  Using cached packaging-26.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting pillow>=6.2.0 (from matplotlib!=3.6.1,>=3.4->seaborn->-r requirements.txt (line 3))
+  Downloading pillow-10.4.0-cp38-cp38-win_amd64.whl.metadata (9.3 kB)
+Collecting pyparsing>=2.3.1 (from matplotlib!=3.6.1,>=3.4->seaborn->-r requirements.txt (line 3))
+  Downloading pyparsing-3.1.4-py3-none-any.whl.metadata (5.1 kB)
+Collecting importlib-resources>=3.2.0 (from matplotlib!=3.6.1,>=3.4->seaborn->-r requirements.txt (line 3))
+  Downloading importlib_resources-6.4.5-py3-none-any.whl.metadata (4.0 kB)
+Collecting six>=1.5 (from python-dateutil>=2.8.2->pandas->-r requirements.txt (line 1))
+  Using cached six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+Downloading pandas-2.0.3-cp38-cp38-win_amd64.whl (10.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 10.8/10.8 MB 9.2 MB/s eta 0:00:00
+Downloading numpy-1.24.4-cp38-cp38-win_amd64.whl (14.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 14.9/14.9 MB 10.9 MB/s eta 0:00:00
+Using cached seaborn-0.13.2-py3-none-any.whl (294 kB)
+Downloading flask-3.0.3-py3-none-any.whl (101 kB)
+Downloading scikit_learn-1.3.2-cp38-cp38-win_amd64.whl (9.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.3/9.3 MB 8.9 MB/s eta 0:00:00
+Downloading blinker-1.8.2-py3-none-any.whl (9.5 kB)
+Downloading click-8.1.8-py3-none-any.whl (98 kB)
+Downloading importlib_metadata-8.5.0-py3-none-any.whl (26 kB)
+Using cached itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+Using cached jinja2-3.1.6-py3-none-any.whl (134 kB)
+Downloading joblib-1.4.2-py3-none-any.whl (301 kB)
+Downloading matplotlib-3.7.5-cp38-cp38-win_amd64.whl (7.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.5/7.5 MB 8.3 MB/s eta 0:00:00
+Using cached python_dateutil-2.9.0.post0-py2.py3-none-any.whl (229 kB)
+Using cached pytz-2025.2-py2.py3-none-any.whl (509 kB)
+Downloading scipy-1.10.1-cp38-cp38-win_amd64.whl (42.2 MB)
+Using cached python_dateutil-2.9.0.post0-py2.py3-none-any.whl (229 kB)
+Using cached pytz-2025.2-py2.py3-none-any.whl (509 kB)
+Using cached python_dateutil-2.9.0.post0-py2.py3-none-any.whl (229 kB)
+Using cached python_dateutil-2.9.0.post0-py2.py3-none-any.whl (229 kB)
+Using cached python_dateutil-2.9.0.post0-py2.py3-none-any.whl (229 kB)
+Using cached pytz-2025.2-py2.py3-none-any.whl (509 kB)
+Downloading scipy-1.10.1-cp38-cp38-win_amd64.whl (42.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 42.2/42.2 MB 8.2 MB/s eta 0:00:00
+Downloading threadpoolctl-3.5.0-py3-none-any.whl (18 kB)
+Using cached tzdata-2025.3-py2.py3-none-any.whl (348 kB)
+Downloading werkzeug-3.0.6-py3-none-any.whl (227 kB)
+Downloading contourpy-1.1.1-cp38-cp38-win_amd64.whl (477 kB)
+Using cached cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Downloading fonttools-4.57.0-cp38-cp38-win_amd64.whl (1.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.5/1.5 MB 8.1 MB/s eta 0:00:00
+Downloading importlib_resources-6.4.5-py3-none-any.whl (36 kB)
+Downloading kiwisolver-1.4.7-cp38-cp38-win_amd64.whl (55 kB)
+Downloading MarkupSafe-2.1.5-cp38-cp38-win_amd64.whl (17 kB)
+Using cached packaging-26.0-py3-none-any.whl (74 kB)
+Downloading pillow-10.4.0-cp38-cp38-win_amd64.whl (2.6 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.6/2.6 MB 7.3 MB/s eta 0:00:00
+Downloading pyparsing-3.1.4-py3-none-any.whl (104 kB)
+Using cached six-1.17.0-py2.py3-none-any.whl (11 kB)
+Downloading zipp-3.20.2-py3-none-any.whl (9.2 kB)
+Using cached colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+Installing collected packages: pytz, zipp, tzdata, threadpoolctl, six, pyparsing, pillow, packaging, numpy, MarkupSafe, kiwisolver, joblib, itsdangerous, fonttools, cycler, colorama, blinker, Werkzeug, scipy, python-dateutil, Jinja2, importlib-resources, importlib-metadata, contourpy, click, scikit-learn, pandas, matplotlib, flask, seaborn, DiamondPricePrediction
+  Attempting uninstall: DiamondPricePrediction
+    Found existing installation: DiamondPricePrediction 0.0.1
+    Uninstalling DiamondPricePrediction-0.0.1:
+      Successfully uninstalled DiamondPricePrediction-0.0.1
+  DEPRECATION: Legacy editable install of DiamondPricePrediction==0.0.1 from file:///D:/Mac/pwskills/pro (from -r requirements.txt (line 7)) (setup.py develop) is deprecated. pip 25.0 will enforce this behaviour change. A possible replacement is to add a pyproject.toml or enable --use-pep517, and use setuptools >= 64. If the resulting installation is not behaving as expected, try using --config-settings editable_mode=compat. Please consult the setuptools documentation for more information. Discussion can be found at https://github.com/pypa/pip/issues/11457
+  Running setup.py develop for DiamondPricePrediction
+Successfully installed DiamondPricePrediction Jinja2-3.1.6 MarkupSafe-2.1.5 Werkzeug-3.0.6 blinker-1.8.2 click-8.1.8 colorama-0.4.6 contourpy-1.1.1 cycler-0.12.1 flask-3.0.3 fonttools-4.57.0 importlib-metadata-8.5.0 importlib-resources-6.4.5 itsdangerous-2.2.0 joblib-1.4.2 kiwisolver-1.4.7 matplotlib-3.7.5 numpy-1.24.4 packaging-26.0 pandas-2.0.3 pillow-10.4.0 pyparsing-3.1.4 python-dateutil-2.9.0.post0 pytz-2025.2 scikit-learn-1.3.2 scipy-1.10.1 seaborn-0.13.2 six-1.17.0 threadpoolctl-3.5.0 tzdata-2025.3 zipp-3.20.2
+
+(D:\Mac\pwskills\pro\venv) D:\Mac\pwskills\pro>git init 
+Initialized empty Git repository in D:/Mac/pwskills/pro/.git/
+
+(D:\Mac\pwskills\pro\venv) D:\Mac\pwskills\pro>git add .
+warning: in the working copy of 'DiamondPricePrediction.egg-info/SOURCES.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'DiamondPricePrediction.egg-info/dependency_links.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'DiamondPricePrediction.egg-info/requires.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'DiamondPricePrediction.egg-info/top_level.txt', LF will be replaced by CRLF the next time Git touches it
+
+(D:\Mac\pwskills\pro\venv) D:\Mac\pwskills\pro>git add .
+
+(D:\Mac\pwskills\pro\venv) D:\Mac\pwskills\pro>git commit -m "first commit"
+[master (root-commit) f82427d] first commit
+ 13 files changed, 64 insertions(+)
+ create mode 100644 .gitignore
+ create mode 100644 .vscode/settings.json
+ create mode 100644 DiamondPricePrediction.egg-info/PKG-INFO
+ create mode 100644 DiamondPricePrediction.egg-info/SOURCES.txt
+ create mode 100644 DiamondPricePrediction.egg-info/dependency_links.txt
+ create mode 100644 DiamondPricePrediction.egg-info/requires.txt
+ create mode 100644 DiamondPricePrediction.egg-info/top_level.txt
+ create mode 100644 README.md
+ create mode 100644 build/lib/src/__init__.py
+ create mode 100644 dist/DiamondPricePrediction-0.0.1-py3.8.egg
+ create mode 100644 requirements.txt
+ create mode 100644 setup.py
+ create mode 100644 src/__init__.py
+
+(D:\Mac\pwskills\pro\venv) D:\Mac\pwskills\pro>git branch -M main
+
+(D:\Mac\pwskills\pro\venv) D:\Mac\pwskills\pro>git remote add origin https://github.com/AkashKhot17/DiamondPricePrediction1.git
+
+(D:\Mac\pwskills\pro\venv) D:\Mac\pwskills\pro>git push -u origin main
+Enumerating objects: 20, done.
+Counting objects: 100% (20/20), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (9/9), done.
+Writing objects: 100% (20/20), 2.55 KiB | 1.28 MiB/s, done.
+Total 20 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/AkashKhot17/DiamondPricePrediction1.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+
+(D:\Mac\pwskills\pro\venv) D:\Mac\pwskills\pro>git add .
+
+(D:\Mac\pwskills\pro\venv) D:\Mac\pwskills\pro>git commiit -m 
+git: 'commiit' is not a git command. See 'git --help'.
+
+The most similar command is
+        commit
+
+(D:\Mac\pwskills\pro\venv) D:\Mac\pwskills\pro>git commiit -m ".gitignore added"
+git: 'commiit' is not a git command. See 'git --help'.
+
+The most similar command is
+        commit
+
+(D:\Mac\pwskills\pro\venv) D:\Mac\pwskills\pro>git comiit -m ".gitignore added"
+git: 'comiit' is not a git command. See 'git --help'.
+
+The most similar command is
+        commit
+
+(D:\Mac\pwskills\pro\venv) D:\Mac\pwskills\pro>git commit -m ".gitignore added"
+[main 82a24da] .gitignore added
+ 1 file changed, 208 insertions(+), 1 deletion(-)
+
+(D:\Mac\pwskills\pro\venv) D:\Mac\pwskills\pro>git push -u origin main
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 2.15 KiB | 2.15 MiB/s, done.
+Total 3 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+To https://github.com/AkashKhot17/DiamondPricePrediction1.git
+   f82427d..82a24da  main -> main
+branch 'main' set up to track 'origin/main'.
+
+(D:\Mac\pwskills\pro\venv) D:\Mac\pwskills\pro>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(base) D:\Mac\pwskills\pro>conda activate venv/
+
+(D:\Mac\pwskills\pro\venv) D:\Mac\pwskills\pro>
+
+
+steps "/"  -> home
+steps "/predict" -> form 
+## http://localhost:5000/predict
